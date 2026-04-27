@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:name="com.example.finacc.FinAccApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/finapp_icon"
+        android:label="FinAcc"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FinAcc"
+        tools:targetApi="35">
+
+        <activity
+            android:name="com.example.finacc.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.FinAcc">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
